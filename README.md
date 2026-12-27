@@ -1,7 +1,7 @@
 ## Hi there, I'm Putter Put! (・∀・)
 
 ### 【 🔗 Connect - リンク 】
-・ SNS: [@Putterp99](https://x.com)
+・ SNS: @Putterp99
 
 
 <!--
