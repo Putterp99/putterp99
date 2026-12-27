@@ -1,13 +1,7 @@
-## Hi there, I'm Putterp99! 👋
+## Hi there, I'm Putter Put! (・∀・)
 
-I am a new developer currently learning a lot of stuff. 
-
-### 🚀 About Me
-- 📚 Currently learning: **HTML, CSS, JavaScript, Python, etc.**
-- 🎯 Current Goal: **Learn something new and try to use it.**
-
-### 📬 Connect
-- 🌐 SNS: @Putterp99
+### 【 🔗 Connect - リンク 】
+・ SNS: [@Putterp99](https://x.com)
 
 
 <!--
